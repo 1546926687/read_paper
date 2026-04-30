@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m tools.parse_pdf:*)",
+      "Bash(python3 -m tools.verify_anchors:*)",
+      "Bash(python3 -m tools.verify_final:*)",
+      "Bash(python3 -m tools.archive_run:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(wc:*)",
+      "Bash(ls:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(git push:*)",
+      "Bash(git reset --hard:*)"
+    ]
+  }
+}
